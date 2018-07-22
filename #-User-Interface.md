@@ -5,11 +5,18 @@ Every user will be having an add blood sugar part in their page where they can a
 There will be a message panel for each users page where they can also see their contact list and send or receive messages from them.**Figure 7**.
 Users can see their recommended diet lists which is given from dietician according to their results **Figure 3**.
 ![Figure 1](https://preview.ibb.co/bV5Bwy/Ekran_Resmi_2018_07_22_11_52_31.png)
+
 ![Figure 2](https://preview.ibb.co/gwfN3d/Ekran_Resmi_2018_07_22_11_53_16.png)
+
 ![Figure 3](https://preview.ibb.co/hh3EGy/Ekran_Resmi_2018_07_22_11_53_41.png)
+
 ![Figure 4](https://preview.ibb.co/fCmZGy/Ekran_Resmi_2018_07_22_11_54_01.png)
+
 ![Figure 5](https://preview.ibb.co/iJVGUJ/Ekran_Resmi_2018_07_22_11_54_22.png)
+
 ![Figure 6](https://preview.ibb.co/f80i9J/Ekran_Resmi_2018_07_22_11_54_48.png)
+
 ![Figure 7](https://preview.ibb.co/db9bUJ/Ekran_Resmi_2018_07_22_11_55_08.png)
+
 ![Figure 8](https://image.ibb.co/cWfuGy/Ekran_Resmi_2018_07_22_11_55_25.png)
  
